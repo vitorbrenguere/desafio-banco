@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 import java.util.List;
 
-public class Conta {
+public class Conta implements IConta {
     private String titular;
     private String tipoDeConta;
     protected double saldo;
